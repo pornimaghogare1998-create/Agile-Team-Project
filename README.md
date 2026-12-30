@@ -1,2 +1,4 @@
 # Agile-Team-Project
-Mini project for Agile practical
+##Project Description
+This understand Agile methodology and learn team collaboration using GitHub
+
